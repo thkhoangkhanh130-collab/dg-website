@@ -15,7 +15,7 @@ IMG_SRC = os.path.join(B, 'src', 'img') if os.path.isdir(os.path.join(B, 'src', 
 CSS = open(os.path.join(B, 'src', 'site.css'), encoding='utf-8').read()
 JS = open(os.path.join(B, 'src', 'site.js'), encoding='utf-8').read()
 e = lambda s: html.escape(str(s), quote=True)
-TODAY = '2026-11-02'
+TODAY = '2026-12-04'
 ASSET_V = '20261118'  # đổi khi sửa site.css/site.js để trình duyệt tải bản mới
 
 # ------------------------------------------------------------------ dữ liệu

@@ -54,7 +54,7 @@ T = {
 
     # ---------------- sản phẩm / mẫu gai
     'Giá niêm yết': 'List price',
-    'Giá và tình trạng hàng theo hệ thống DG Đặt Hàng (02/11/2026).': 'Prices and stock status from the DG Đặt Hàng system (2 Nov 2026).',
+    'Giá và tình trạng hàng theo hệ thống DG Đặt Hàng (04/12/2026).': 'Prices and stock status from the DG Đặt Hàng system (4 Dec 2026).',
     'Mâm': 'Rim',
     'Sâu gai': 'Tread depth',
     'Tải đơn': 'Single load',
@@ -264,7 +264,7 @@ T = {
     'Căn cứ xử lý:': 'Legal basis:',
     'Cần báo giá hoặc tư vấn chọn lốp?': 'Need a quote or help choosing tyres?',
     'Cần hồ sơ kỹ thuật chi tiết của từng mẫu gai? Nhắn Zalo': 'Need detailed technical data for a tread pattern? Message us on Zalo',
-    'Cập nhật ngày 02/11/2026.': 'Updated 2 November 2026.',
+    'Cập nhật ngày 04/12/2026.': 'Updated 4 December 2026.',
     'Cửa hàng & giao hàng': 'Store & delivery',
     'Dành cho đại lý · garage · đội xe': 'For dealers · garages · fleets',
     'Dương Gia hiện là nhà phân phối lốp WYNSTAR tại Việt Nam và vận hành cửa hàng dịch vụ lốp tại Đắk Lắk: lốp xe, mâm xe, ắc quy, dầu nhớt và các dịch vụ lốp.':
