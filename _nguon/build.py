@@ -16,7 +16,7 @@ CSS = open(os.path.join(B, 'src', 'site.css'), encoding='utf-8').read()
 JS = open(os.path.join(B, 'src', 'site.js'), encoding='utf-8').read()
 e = lambda s: html.escape(str(s), quote=True)
 TODAY = '2026-12-04'
-ASSET_V = '20261118'  # đổi khi sửa site.css/site.js để trình duyệt tải bản mới
+ASSET_V = '20261204'  # đổi khi sửa site.css/site.js để trình duyệt tải bản mới
 
 # ------------------------------------------------------------------ dữ liệu
 def key(s): return re.sub(r'\s+', ' ', str(s)).strip().lower()
@@ -172,7 +172,7 @@ def page(path, depth, title, desc, active, body, ld=None, og_title=None):
 <footer class="foot">
   <div class="wrap">
     <div><img src="{r}img/logo-dg-trang.png" alt="Dương Gia" width="83" height="34" style="height:34px;width:auto;margin-bottom:14px">
-      <p class="co"><b>{CTY['ten']}</b><br>MST/ĐKDN {CTY['mst']} · cấp lần đầu 13/01/2025, Sở KH&amp;ĐT tỉnh Đắk Lắk · Người đại diện theo pháp luật: {CTY['dai_dien']}<br>Trụ sở: {CTY['dia_chi']}<br>Hotline · Zalo: <a href="tel:{CTY['tel']}">{CTY['hotline']}</a> · Email: <a href="mailto:{CTY['email']}">{CTY['email']}</a></p></div>
+      <p class="co"><b>{CTY['ten']}</b><br>MST/ĐKDN {CTY['mst']} · cấp lần đầu 13/01/2025, Sở KH&amp;ĐT tỉnh Đắk Lắk · Người đại diện theo pháp luật: {CTY['dai_dien']}<br>Trụ sở: {CTY['dia_chi']}<br>Cửa hàng: {CTY['cua_hang_ten']}, {CTY['cua_hang']}<br>Văn phòng đại diện: {CTY['vpdd']}<br>Hotline · Zalo: <a href="tel:{CTY['tel']}">{CTY['hotline']}</a> · Email: <a href="mailto:{CTY['email']}">{CTY['email']}</a></p></div>
     <div><h2>Sản phẩm &amp; đại lý</h2><ul><li><a href="{href(r, 'san-pham/')}">Lốp WYNSTAR</a></li><li><a href="{href(r, 'dai-ly.html')}">Chương trình đại lý</a></li><li><a href="{CTY['app']}" rel="noopener">Ứng dụng DG Đặt Hàng ↗</a></li><li><a href="{href(r, 'bao-hanh.html')}">Bảo hành &amp; kỹ thuật</a></li></ul></div>
     <div><h2>Công ty</h2><ul><li><a href="{href(r, 'gioi-thieu.html')}">Về Dương Gia</a></li><li><a href="{href(r, 'thuong-hieu-wynstar.html')}">Thương hiệu WYNSTAR</a></li><li><a href="{href(r, 'lien-he.html')}">Liên hệ</a></li><li><a href="{href(r, 'chinh-sach.html')}">Chính sách &amp; điều khoản</a></li></ul></div>
   </div>
@@ -254,9 +254,10 @@ def form_dai_ly(r):
 </form>'''
 
 def stores_html(r, light=True):
-    maps = 'https://www.google.com/maps/search/?api=1&query=' + CTY['dia_chi'].replace(' ', '+').replace(',', '%2C')
-    return f'''<div class="loc">
-  <div class="lc"><span class="tag">Cửa hàng · Đắk Lắk</span><h3 class="disp">Cửa hàng Dương Gia</h3><p>{CTY['dia_chi']}</p><p>Thứ Hai – Thứ Bảy, 7:00 – 17:00 (nghỉ trưa) · Nghỉ Chủ nhật</p><p>Lốp xe · mâm xe · ắc quy · dầu nhớt · dịch vụ lốp</p><p style="margin-top:14px"><a class="link-more" href="{maps}" rel="noopener">Chỉ đường trên Google Maps →</a></p></div>
+    q = lambda s: 'https://www.google.com/maps/search/?api=1&query=' + s.replace(' ', '+').replace(',', '%2C').replace('/', '%2F')
+    return f'''<div class="loc loc3">
+  <div class="lc"><span class="tag">Cửa hàng · Đắk Lắk</span><h3 class="disp">{CTY['cua_hang_ten']}</h3><p>{CTY['cua_hang']}</p><p>Thứ Hai – Thứ Bảy, 7:00 – 17:00 (nghỉ trưa) · Nghỉ Chủ nhật</p><p>Lốp xe · mâm xe · ắc quy · dầu nhớt · dịch vụ lốp</p><p style="margin-top:14px"><a class="link-more" href="{q(CTY['cua_hang_ten'] + ', ' + CTY['cua_hang'])}" rel="noopener">Chỉ đường trên Google Maps →</a></p></div>
+  <div class="lc"><span class="tag">Văn phòng · TP.HCM</span><h3 class="disp">Văn phòng đại diện</h3><p>{CTY['vpdd']}</p><p>Tiếp đại lý, đội xe và đối tác tại khu vực phía Nam; vui lòng gọi trước khi đến.</p><p style="margin-top:14px"><a class="link-more" href="{q(CTY['vpdd'])}" rel="noopener">Chỉ đường trên Google Maps →</a></p></div>
   <div class="lc"><span class="tag">Giao hàng · Toàn quốc</span><h3 class="disp">Giao đến tận nơi</h3><p>Giao hàng toàn quốc theo địa chỉ, phí theo địa chỉ giao và báo trước khi xác nhận đơn.</p><p>Miễn phí giao hàng trong TP.HCM (địa bàn cũ).</p><p>Đại lý đặt hàng trên ứng dụng DG Đặt Hàng; Dương Gia xác nhận đơn và giao hàng.</p><p style="margin-top:14px"><a class="link-more" href="{CTY['app']}" rel="noopener">Mở ứng dụng DG Đặt Hàng →</a></p></div>
 </div>'''
 
@@ -305,7 +306,7 @@ def build_home():
     <div class="stats">
       <div><div class="n">2,7 triệu</div><div class="l">lốp radial toàn thép mỗi năm — công suất nhà máy sản xuất WYNSTAR</div></div>
       <div><div class="n">80+</div><div class="l">quốc gia nhập khẩu sản phẩm của nhà máy, trong đó có Việt Nam</div></div>
-      <div><div class="n">3 năm</div><div class="l">bảo hành kể từ ngày mua hàng tại Dương Gia</div></div>
+      <div><div class="n">05 năm</div><div class="l">bảo hành kể từ ngày sản xuất</div></div>
       <div><div class="n">Toàn quốc</div><div class="l">giao hàng theo địa chỉ, miễn phí trong TP.HCM (địa bàn cũ)</div></div>
     </div>
   </div>
@@ -364,7 +365,7 @@ def build_home():
   <div><p class="eyebrow">Liên hệ</p><h2 class="disp">Cần báo giá hoặc tư vấn chọn lốp?</h2>
     <div class="big"><a href="tel:{CTY['tel']}">{CTY['hotline']}</a></div>
     <div class="row"><span>Gọi hoặc Zalo cùng số</span><span>{CTY['email']}</span></div>
-    <p class="muted" style="margin:28px 0 0;font-size:14px;max-width:440px">Bảo hành 3 năm kể từ ngày mua hàng tại Dương Gia đối với lỗi do sản xuất. Phản hồi bảo hành trong 7 ngày làm việc.</p>
+    <p class="muted" style="margin:28px 0 0;font-size:14px;max-width:440px">Bảo hành 05 năm kể từ ngày sản xuất (theo mã DOT trên hông lốp) đối với lỗi kỹ thuật của nhà sản xuất. Phản hồi bảo hành trong 7 ngày làm việc.</p>
     <div class="ctas" style="margin-top:24px"><a class="btn btn-pri" href="{CTY['zalo']}" rel="noopener">Chat Zalo</a><a class="btn btn-ghost" href="tel:{CTY['tel']}">Gọi ngay</a></div></div>
   {form_bao_gia(r)}
 </div></section>'''
@@ -372,10 +373,10 @@ def build_home():
            'url': CTY['domain'] + '/', 'logo': CTY['domain'] + '/img/icon-512.png', 'taxID': CTY['mst'], 'email': CTY['email'], 'telephone': CTY['tel_intl'],
            'address': {'@type': 'PostalAddress', 'streetAddress': 'KM 10 Quốc lộ 27, Thôn 8', 'addressLocality': 'Xã Ea Ktur', 'addressRegion': 'Đắk Lắk', 'addressCountry': 'VN'},
            'slogan': CTY['slogan']},
-          {'@context': 'https://schema.org', '@type': 'TireShop', 'name': 'Cửa hàng Dương Gia', 'url': CTY['domain'] + '/', 'image': CTY['domain'] + '/img/og.jpg', 'telephone': CTY['tel_intl'],
-           'address': {'@type': 'PostalAddress', 'streetAddress': 'KM 10 Quốc lộ 27, Thôn 8', 'addressLocality': 'Xã Ea Ktur', 'addressRegion': 'Đắk Lắk', 'addressCountry': 'VN'},
+          {'@context': 'https://schema.org', '@type': 'TireShop', 'name': CTY['cua_hang_ten'], 'url': CTY['domain'] + '/', 'image': CTY['domain'] + '/img/og.jpg', 'telephone': CTY['tel_intl'],
+           'address': {'@type': 'PostalAddress', 'streetAddress': 'Đường 10/3', 'addressLocality': 'Phường Buôn Ma Thuột', 'addressRegion': 'Đắk Lắk', 'addressCountry': 'VN'},
            'openingHoursSpecification': [{'@type': 'OpeningHoursSpecification', 'dayOfWeek': ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'], 'opens': '07:00', 'closes': '17:00'}]}]
-    write('index.html', page('', 0, 'Lốp tải WYNSTAR nhập khẩu chính ngạch | Dương Gia', 'Dương Gia nhập khẩu và phân phối lốp tải radial toàn thép WYNSTAR cho đại lý, garage, đội xe. Giá niêm yết công khai, bảo hành 3 năm, giao hàng toàn quốc.', '', body, ld, 'Dương Gia — Lốp tải nhập khẩu chính ngạch'))
+    write('index.html', page('', 0, 'Lốp tải WYNSTAR nhập khẩu chính ngạch | Dương Gia', 'Dương Gia nhập khẩu và phân phối lốp tải radial toàn thép WYNSTAR cho đại lý, garage, đội xe. Giá niêm yết công khai, bảo hành 05 năm, giao hàng toàn quốc.', '', body, ld, 'Dương Gia — Lốp tải nhập khẩu chính ngạch'))
 
 # ------------------------------------------------------------------ DANH MỤC
 def build_listing():
@@ -448,7 +449,7 @@ def build_patterns():
       <p class="eyebrow">WYNSTAR · {e(rl)}</p>
       <h1 class="disp">{e(P)}</h1>
       <p class="sub">{e(pattern_sub(P, items))}</p>
-      <div class="badges"><span class="badge">Bảo hành 3 năm</span><span class="badge">Đã gồm VAT</span><span class="badge">Nhập khẩu chính ngạch</span></div>
+      <div class="badges"><span class="badge">Bảo hành 05 năm</span><span class="badge">Đã gồm VAT</span><span class="badge">Nhập khẩu chính ngạch</span></div>
       <p class="lb" style="margin:22px 0 8px">Chọn cỡ lốp</p>
       <div class="sizes">{sizes}</div>
       <div class="kv">{kv_html}</div>
@@ -482,7 +483,7 @@ def build_patterns():
   <div class="cond" style="margin-top:28px">
     <div class="cd"><h3 class="disp">Vị trí lắp &amp; tuyến đường</h3>{pos_txt}{road_p}</div>
     <div class="cd"><h3 class="disp">Áp suất &amp; bảo dưỡng</h3><p>Bơm đúng áp suất theo bảng tải trọng – áp suất của nhà sản xuất (cột Tải đơn, Tải đôi ở bảng trên). Kiểm tra áp suất khi lốp nguội, đảo lốp định kỳ, không chở quá tải thiết kế.</p></div>
-    <div class="cd"><h3 class="disp">Bảo hành 3 năm</h3><p>Kể từ ngày mua hàng tại Dương Gia, đối với lỗi do sản xuất.</p><ol><li>Báo qua đại lý hoặc hotline {CTY['hotline']}</li><li>Gửi ảnh lốp, số DOT và chứng từ mua hàng</li><li>Dương Gia thẩm định cùng nhà sản xuất</li><li>Phản hồi kết quả trong 7 ngày làm việc</li></ol></div>
+    <div class="cd"><h3 class="disp">Bảo hành 05 năm</h3><p>Kể từ ngày sản xuất (theo mã DOT trên hông lốp), đối với lỗi kỹ thuật của nhà sản xuất.</p><ol><li>Báo qua đại lý hoặc hotline {CTY['hotline']}</li><li>Gửi ảnh lốp, số DOT và chứng từ mua hàng</li><li>Dương Gia thẩm định cùng nhà sản xuất</li><li>Phản hồi kết quả trong 7 ngày làm việc</li></ol></div>
   </div>
 </div></section>
 <section class="dark"><div class="sec"><div class="wrap">
@@ -539,7 +540,7 @@ def build_brand():
         <div><b>2024</b><span>Sản xuất 2,594 triệu lốp, giá trị sản lượng 2,425 tỷ nhân dân tệ.</span></div>
       </div></div>
     <div><p class="eyebrow">Tại Việt Nam</p><h2 class="disp">Dương Gia phân phối</h2>
-      <p class="intro" style="margin-bottom:20px">Dương Gia nhập khẩu trực tiếp từ nhà máy, kiểm soát chứng từ từng lô hàng, bảo hành 3 năm và hỗ trợ đại lý trên toàn quốc.</p>
+      <p class="intro" style="margin-bottom:20px">Dương Gia nhập khẩu trực tiếp từ nhà máy, kiểm soát chứng từ từng lô hàng, bảo hành 05 năm và hỗ trợ đại lý trên toàn quốc.</p>
       <div style="display:grid;gap:14px">{groups}</div>
       <div class="ctas" style="margin-top:24px"><a class="btn btn-ink" href="{href(r, 'san-pham/')}">Xem bảng giá &amp; thông số</a><a class="btn btn-line" href="{href(r, 'dai-ly.html')}">Trở thành đại lý</a></div></div>
   </div>
@@ -581,7 +582,7 @@ def build_dealer():
     <p class="muted" style="font-size:15px">Hoặc gọi / Zalo trực tiếp <a href="tel:{CTY['tel']}" style="color:var(--brass-l);font-weight:700">{CTY['hotline']}</a>.</p>
     <div class="prose" style="margin-top:28px"><h3 style="color:var(--cream);margin-top:0">Câu hỏi thường gặp</h3>
       <p style="color:var(--soft-d)"><b style="color:var(--cream)">Có được trộn nhiều mã gai trong một đơn?</b><br>Có. Một đơn có thể gồm nhiều mã gai và cỡ lốp khác nhau.</p>
-      <p style="color:var(--soft-d)"><b style="color:var(--cream)">Bảo hành xử lý thế nào?</b><br>Bảo hành 3 năm kể từ ngày mua hàng tại Dương Gia đối với lỗi do sản xuất. Đại lý tiếp nhận và chuyển hồ sơ cho Dương Gia; Dương Gia phản hồi trong 7 ngày làm việc.</p>
+      <p style="color:var(--soft-d)"><b style="color:var(--cream)">Bảo hành xử lý thế nào?</b><br>Bảo hành 05 năm kể từ ngày sản xuất (theo mã DOT trên hông lốp) đối với lỗi kỹ thuật của nhà sản xuất. Đại lý tiếp nhận và chuyển hồ sơ cho Dương Gia; Dương Gia phản hồi trong 7 ngày làm việc.</p>
       <p style="color:var(--soft-d)"><b style="color:var(--cream)">Có xuất hóa đơn VAT không?</b><br>Có. Giá đã gồm VAT; Dương Gia xuất hóa đơn VAT cho đơn sỉ và khách doanh nghiệp.</p></div></div>
   {form_dai_ly(r)}
 </div></section>'''
@@ -598,7 +599,7 @@ def build_warranty():
   <div class="prose">
     <h2 id="chinh-sach">Chính sách bảo hành</h2>
     <ul>
-      <li><b>Thời hạn:</b> 3 năm kể từ ngày mua hàng tại Dương Gia.</li>
+      <li><b>Thời hạn:</b> 05 năm kể từ ngày sản xuất, xác định theo mã DOT (tuần/năm sản xuất) trên hông lốp.</li>
       <li><b>Phạm vi:</b> hư hỏng do lỗi sản xuất (vật liệu, chế tạo) của nhà sản xuất.</li>
       <li><b>Áp dụng cho:</b> lốp WYNSTAR do Dương Gia phân phối, có chứng từ mua hàng (hóa đơn hoặc đơn đặt hàng).</li>
       <li><b>Không thuộc phạm vi bảo hành:</b> hư hỏng do non hơi hoặc quá áp, chở quá tải, lắp sai vị trí hoặc sai vành, va chạm, cắt rách do vật sắc nhọn, mòn tự nhiên, sửa chữa không đúng kỹ thuật.</li>
@@ -636,7 +637,7 @@ def build_warranty():
     <div class="note-box">Cần hồ sơ kỹ thuật chi tiết của từng mẫu gai? Nhắn Zalo <b>{CTY['hotline']}</b> — Dương Gia gửi catalog và bảng thông số.</div>
   </div>
 </div></section>'''
-    write('bao-hanh.html', page('bao-hanh.html', 0, 'Bảo hành lốp WYNSTAR 3 năm & cách đọc thông số lốp | Dương Gia', 'Chính sách bảo hành 3 năm cho lốp WYNSTAR do Dương Gia phân phối, quy trình 4 bước phản hồi trong 7 ngày làm việc, cách đọc thông số lốp tải và hướng dẫn sử dụng.', 'bao-hanh', body, [ld_crumbs([('Bảo hành & Kỹ thuật', 'bao-hanh.html')])]))
+    write('bao-hanh.html', page('bao-hanh.html', 0, 'Bảo hành lốp WYNSTAR 05 năm & cách đọc thông số lốp | Dương Gia', 'Chính sách bảo hành 05 năm cho lốp WYNSTAR do Dương Gia phân phối, quy trình 4 bước phản hồi trong 7 ngày làm việc, cách đọc thông số lốp tải và hướng dẫn sử dụng.', 'bao-hanh', body, [ld_crumbs([('Bảo hành & Kỹ thuật', 'bao-hanh.html')])]))
 
 # ------------------------------------------------------------------ GIỚI THIỆU
 def build_about():
@@ -665,6 +666,8 @@ def build_about():
     <tr><th>Mã số thuế</th><td>{CTY['mst']}</td></tr>
     <tr><th>Người đại diện theo pháp luật</th><td>{CTY['dai_dien']} — {CTY['chuc_vu']}</td></tr>
     <tr><th>Trụ sở</th><td>{CTY['dia_chi']}</td></tr>
+    <tr><th>Cửa hàng</th><td>{CTY['cua_hang_ten']} — {CTY['cua_hang']}</td></tr>
+    <tr><th>Văn phòng đại diện</th><td>{CTY['vpdd']}</td></tr>
     <tr><th>Điện thoại</th><td><a href="tel:{CTY['tel']}">{CTY['hotline']}</a></td></tr>
     <tr><th>Email</th><td><a href="mailto:{CTY['email']}">{CTY['email']}</a></td></tr>
   </tbody></table></div>
@@ -715,7 +718,7 @@ def build_policy():
     </ul>
     <h2 id="doi-hang">Bảo hành &amp; đổi hàng</h2>
     <ul>
-      <li>Bảo hành 3 năm kể từ ngày mua hàng đối với lỗi do sản xuất — chi tiết tại trang <a href="{href(r, 'bao-hanh.html')}">Bảo hành &amp; kỹ thuật</a>.</li>
+      <li>Bảo hành 05 năm kể từ ngày sản xuất (theo mã DOT trên hông lốp) đối với lỗi kỹ thuật của nhà sản xuất — chi tiết tại trang <a href="{href(r, 'bao-hanh.html')}">Bảo hành &amp; kỹ thuật</a>.</li>
       <li>Dương Gia đổi đúng hàng khi giao sai quy cách, sai mã gai hoặc sai số lượng so với đơn đặt hàng đã xác nhận, khi được báo trong 05 ngày làm việc kể từ khi nhận hàng; Dương Gia chịu chi phí vận chuyển phát sinh khi lỗi do Dương Gia.</li>
       <li>Hoàn tiền (khi hai bên thống nhất không đổi hàng): chuyển khoản về tài khoản đã thanh toán trong 09 ngày làm việc kể từ ngày thống nhất.</li>
       <li>Lốp đã lắp lên xe hoặc đã sử dụng không áp dụng đổi trả, trừ trường hợp được bảo hành.</li>

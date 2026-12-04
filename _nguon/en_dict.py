@@ -69,7 +69,7 @@ T = {
     'Bơm đúng áp suất theo bảng tải trọng – áp suất của nhà sản xuất (cột Tải đơn, Tải đôi ở bảng trên). Kiểm tra áp suất khi lốp nguội, đảo lốp định kỳ, không chở quá tải thiết kế.':
         'Inflate to the pressure in the manufacturer’s load–pressure table (Single load and Dual load columns above). Check pressure when tyres are cold, rotate tyres regularly and never exceed the design load.',
     'Bảng thông số kỹ thuật': 'Technical specifications',
-    'Bảo hành 3 năm': '3-year warranty',
+    'Bảo hành 05 năm': '5-year warranty',
     'Bề rộng': 'Section width',
     'Bốn điểm làm nên WYNSTAR': 'Four things that make WYNSTAR',
     'Cao tốc · Quốc lộ': 'Expressway · Highway',
@@ -87,7 +87,7 @@ T = {
     'Hạn chế nóng lốp khi xe chạy liên tục trên cao tốc.': 'Limits heat build-up during sustained expressway driving.',
     'Khung bố và tanh lốp gia cường': 'Reinforced casing and bead',
     'Kết cấu chắc chắn, bền bỉ khi chở nặng đường dài.': 'A robust structure that stays durable under heavy long-haul loads.',
-    'Kể từ ngày mua hàng tại Dương Gia, đối với lỗi do sản xuất.': 'From the date of purchase from Dương Gia, covering manufacturing defects.',
+    'Kể từ ngày sản xuất (theo mã DOT trên hông lốp), đối với lỗi kỹ thuật của nhà sản xuất.': 'From the date of manufacture (per the DOT code on the sidewall), covering manufacturing defects.',
     'Mâm (vành)': 'Rim',
     'Mẫu gai liên quan': 'Related tread patterns',
     'Mở tài khoản đại lý →': 'Open a dealer account →',
@@ -200,8 +200,8 @@ T = {
         '21 tread patterns and 32 WYNSTAR truck tyre sizes: list prices incl. VAT, stock status and manufacturer specifications. Filter by tyre size and road type.',
     '21 mẫu gai, 32 quy cách lốp tải radial toàn thép và lốp tải nhẹ. Giá niêm yết đã gồm VAT; giá và tình trạng hàng cập nhật từ hệ thống đặt hàng của Dương Gia.':
         '21 tread patterns and 32 sizes of all-steel radial truck and light-truck tyres. List prices include VAT; prices and stock status are updated from Dương Gia’s ordering system.',
-    '3 năm': '3 years',
-    '3 năm kể từ ngày mua hàng tại Dương Gia.': '3 years from the date of purchase from Dương Gia.',
+    '05 năm': '5 years',
+    '05 năm kể từ ngày sản xuất, xác định theo mã DOT (tuần/năm sản xuất) trên hông lốp.': '5 years from the date of manufacture, determined by the DOT code (week/year of manufacture) on the sidewall.',
     '32 quy cách': '32 sizes',
     '7 ngày làm việc': '7 working days',
     ': 315 là bề rộng (mm), 80 là tỷ lệ chiều cao hông lốp so với bề rộng (%). Quy cách có chữ': ': 315 is the section width (mm) and 80 is the sidewall height as a percentage of the width. A size ending in',
@@ -212,12 +212,12 @@ T = {
     'Bên kiểm soát dữ liệu:': 'Data controller:',
     'Bạc · Vàng · Kim Cương': 'Silver · Gold · Diamond',
     'Bảo hành & đổi hàng': 'Warranty & exchanges',
-    'Bảo hành 3 năm kể từ ngày mua hàng tại Dương Gia đối với lỗi do sản xuất. Phản hồi bảo hành trong 7 ngày làm việc.':
-        '3-year warranty against manufacturing defects from the date of purchase from Dương Gia; response within 7 working days.',
-    'Bảo hành 3 năm kể từ ngày mua hàng tại Dương Gia đối với lỗi do sản xuất. Đại lý tiếp nhận và chuyển hồ sơ cho Dương Gia; Dương Gia phản hồi trong 7 ngày làm việc.':
-        '3-year warranty against manufacturing defects from the date of purchase from Dương Gia. Dealers receive claims and forward them to Dương Gia; response within 7 working days.',
-    'Bảo hành 3 năm kể từ ngày mua hàng đối với lỗi do sản xuất — chi tiết tại trang': '3-year warranty against manufacturing defects from the date of purchase — details on the',
-    'Bảo hành lốp WYNSTAR 3 năm & cách đọc thông số lốp | Dương Gia': 'WYNSTAR 3-year tyre warranty & how to read tyre markings | Dương Gia',
+    'Bảo hành 05 năm kể từ ngày sản xuất (theo mã DOT trên hông lốp) đối với lỗi kỹ thuật của nhà sản xuất. Phản hồi bảo hành trong 7 ngày làm việc.':
+        '5-year warranty against manufacturing defects from the date of manufacture (per the DOT code on the sidewall); response within 7 working days.',
+    'Bảo hành 05 năm kể từ ngày sản xuất (theo mã DOT trên hông lốp) đối với lỗi kỹ thuật của nhà sản xuất. Đại lý tiếp nhận và chuyển hồ sơ cho Dương Gia; Dương Gia phản hồi trong 7 ngày làm việc.':
+        '5-year warranty against manufacturing defects from the date of manufacture (per the DOT code on the sidewall). Dealers receive claims and forward them to Dương Gia; response within 7 working days.',
+    'Bảo hành 05 năm kể từ ngày sản xuất (theo mã DOT trên hông lốp) đối với lỗi kỹ thuật của nhà sản xuất — chi tiết tại trang': '5-year warranty against manufacturing defects from the date of manufacture (per the DOT code on the sidewall) — details on the',
+    'Bảo hành lốp WYNSTAR 05 năm & cách đọc thông số lốp | Dương Gia': 'WYNSTAR 5-year tyre warranty & how to read tyre markings | Dương Gia',
     'Bảo hành xử lý thế nào?': 'How are warranty claims handled?',
     'Bảo vệ dữ liệu cá nhân': 'Personal data protection',
     'Bề rộng danh nghĩa của lốp, tính bằng inch.': 'Nominal section width of the tyre, in inches.',
@@ -229,8 +229,8 @@ T = {
     'Chính sách': 'Policies',
     'Chính sách & điều khoản | Dương Gia': 'Policies & terms | Dương Gia',
     'Chính sách bảo hành': 'Warranty policy',
-    'Chính sách bảo hành 3 năm cho lốp WYNSTAR do Dương Gia phân phối, quy trình 4 bước phản hồi trong 7 ngày làm việc, cách đọc thông số lốp tải và hướng dẫn sử dụng.':
-        '3-year warranty for WYNSTAR tyres distributed by Dương Gia, a 4-step claim process with a response within 7 working days, how to read truck tyre markings, and usage guidance.',
+    'Chính sách bảo hành 05 năm cho lốp WYNSTAR do Dương Gia phân phối, quy trình 4 bước phản hồi trong 7 ngày làm việc, cách đọc thông số lốp tải và hướng dẫn sử dụng.':
+        '5-year warranty for WYNSTAR tyres distributed by Dương Gia, a 4-step claim process with a response within 7 working days, how to read truck tyre markings, and usage guidance.',
     'Chính sách bảo hành lốp WYNSTAR do Dương Gia phân phối, cách đọc thông số lốp và hướng dẫn sử dụng an toàn.':
         'Warranty policy for WYNSTAR tyres distributed by Dương Gia, how to read tyre markings and safe-use guidance.',
     'Chính sách giá và thanh toán, giao hàng, bảo hành và đổi hàng, bảo mật thông tin, giải quyết khiếu nại của Dương Gia.':
@@ -275,10 +275,10 @@ T = {
         'Dương Gia never asks for payment into a personal account. If you are told our bank account has changed, please call +84 973 929 321 to verify before paying.',
     'Dương Gia kiểm tra, thẩm định; với lỗi sản phẩm, phối hợp cùng nhà sản xuất khi cần.': 'Dương Gia investigates; for product defects, we work with the manufacturer where needed.',
     'Dương Gia liên hệ, xác nhận thông tin và mở tài khoản.': 'Dương Gia contacts you, verifies your details and opens your account.',
-    'Dương Gia nhập khẩu trực tiếp từ nhà máy, kiểm soát chứng từ từng lô hàng, bảo hành 3 năm và hỗ trợ đại lý trên toàn quốc.':
-        'Dương Gia imports directly from the factory, controls documents for every shipment, offers a 3-year warranty and supports dealers across Vietnam.',
-    'Dương Gia nhập khẩu và phân phối lốp tải radial toàn thép WYNSTAR cho đại lý, garage, đội xe. Giá niêm yết công khai, bảo hành 3 năm, giao hàng toàn quốc.':
-        'Dương Gia imports and distributes WYNSTAR all-steel radial truck tyres to dealers, garages and fleets. Published list prices, 3-year warranty, nationwide delivery in Vietnam.',
+    'Dương Gia nhập khẩu trực tiếp từ nhà máy, kiểm soát chứng từ từng lô hàng, bảo hành 05 năm và hỗ trợ đại lý trên toàn quốc.':
+        'Dương Gia imports directly from the factory, controls documents for every shipment, offers a 5-year warranty and supports dealers across Vietnam.',
+    'Dương Gia nhập khẩu và phân phối lốp tải radial toàn thép WYNSTAR cho đại lý, garage, đội xe. Giá niêm yết công khai, bảo hành 05 năm, giao hàng toàn quốc.':
+        'Dương Gia imports and distributes WYNSTAR all-steel radial truck tyres to dealers, garages and fleets. Published list prices, 5-year warranty, nationwide delivery in Vietnam.',
     'Dương Gia phân phối': 'Distributed by Dương Gia',
     'Dương Gia phản hồi kết quả trong': 'Dương Gia gives its decision within',
     'Dương Gia thông báo kết quả và hướng xử lý trong 7 ngày làm việc kể từ khi nhận đủ thông tin.': 'Dương Gia informs you of the outcome and resolution within 7 working days of receiving complete information.',
@@ -469,7 +469,7 @@ T = {
     'Xem giá đại lý, chọn hàng và gửi đơn trên ứng dụng.': 'See dealer prices, choose products and submit orders in the app.',
     'Xác minh': 'Verification',
     'Xóa bộ lọc': 'Clear filters',
-    'bảo hành kể từ ngày mua hàng tại Dương Gia': 'warranty from the date of purchase from Dương Gia',
+    'bảo hành kể từ ngày sản xuất': 'warranty from the date of manufacture',
     'giao hàng theo địa chỉ, miễn phí trong TP.HCM (địa bàn cũ)': 'delivery in Vietnam, free within Ho Chi Minh City (former city boundary)',
     'hoặc gọi 0973 929 321 để được tư vấn.': 'or call +84 973 929 321 for advice.',
     'hư hỏng do lỗi sản xuất (vật liệu, chế tạo) của nhà sản xuất.': 'damage caused by manufacturing defects (materials or workmanship).',
@@ -519,4 +519,19 @@ T = {
     '— Dương Gia gửi catalog và bảng thông số.': '— Dương Gia will send the catalogue and specification sheet.',
     'Lốp tải': 'Truck tyres',
     'Xem toàn bộ': 'See all',
+    # --- 04/12/2026: địa chỉ cửa hàng, VPĐD, 34 quy cách
+    'Cửa hàng: Lốp Ô tô Tây Nguyên – Dương Gia, Đường 10/3, Phường Buôn Ma Thuột, Tỉnh Đắk Lắk': 'Store: Lốp Ô tô Tây Nguyên – Dương Gia, 10/3 Street, Buôn Ma Thuột Ward, Đắk Lắk Province, Vietnam',
+    'Văn phòng đại diện: B4 – Chung cư Mỹ Phước, 280/29 Bùi Hữu Nghĩa, Phường Gia Định, TP. Hồ Chí Minh': 'Representative office: B4 – Mỹ Phước Apartments, 280/29 Bùi Hữu Nghĩa Street, Gia Định Ward, Ho Chi Minh City, Vietnam',
+    'Văn phòng đại diện': 'Representative office',
+    'B4 – Chung cư Mỹ Phước, 280/29 Bùi Hữu Nghĩa, Phường Gia Định, TP. Hồ Chí Minh': 'B4 – Mỹ Phước Apartments, 280/29 Bùi Hữu Nghĩa Street, Gia Định Ward, Ho Chi Minh City, Vietnam',
+    'Lốp Ô tô Tây Nguyên – Dương Gia': 'Lốp Ô tô Tây Nguyên – Dương Gia',
+    'Đường 10/3, Phường Buôn Ma Thuột, Tỉnh Đắk Lắk': '10/3 Street, Buôn Ma Thuột Ward, Đắk Lắk Province, Vietnam',
+    'Văn phòng · TP.HCM': 'Office · Ho Chi Minh City',
+    'Tiếp đại lý, đội xe và đối tác tại khu vực phía Nam; vui lòng gọi trước khi đến.': 'Meetings with dealers, fleets and partners in southern Vietnam; please call before visiting.',
+    '21 mẫu gai, 34 quy cách lốp tải WYNSTAR: giá niêm yết đã gồm VAT, tình trạng hàng, thông số kỹ thuật theo nhà sản xuất. Lọc theo cỡ lốp và tuyến đường.': '21 tread patterns and 34 WYNSTAR truck tyre sizes: list prices incl. VAT, stock status and manufacturer specifications. Filter by tyre size and road type.',
+    '21 mẫu gai, 34 quy cách lốp tải radial toàn thép và lốp tải nhẹ. Giá niêm yết đã gồm VAT; giá và tình trạng hàng cập nhật từ hệ thống đặt hàng của Dương Gia.': '21 tread patterns and 34 sizes of all-steel radial truck and light-truck tyres. List prices include VAT; prices and stock status are updated from Dương Gia’s ordering system.',
+    'Cửa hàng': 'Store',
+    'Lốp Ô tô Tây Nguyên – Dương Gia — Đường 10/3, Phường Buôn Ma Thuột, Tỉnh Đắk Lắk': 'Lốp Ô tô Tây Nguyên – Dương Gia — 10/3 Street, Buôn Ma Thuột Ward, Đắk Lắk Province, Vietnam',
+    'Đường 10/3': '10/3 Street',
+    'Phường Buôn Ma Thuột': 'Buôn Ma Thuột Ward',
 }

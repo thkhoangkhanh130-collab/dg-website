@@ -170,6 +170,8 @@ textarea{padding:10px 12px;min-height:96px;resize:vertical}
 
 /* điểm phục vụ */
 .loc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.loc.loc3{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:1000px){.loc.loc3{grid-template-columns:1fr}}
 .lc{background:var(--paper);border:1px solid var(--line);padding:26px}
 .lc h3{font-size:28px}
 .lc p{margin:6px 0 0;font-size:14px;color:var(--text-2)}
