@@ -123,6 +123,8 @@ def to_en(src, rel):
         h = h.replace('<nav class="toc"', '<div class="note-box" style="margin-bottom:24px">This English page is a translation provided for reference. If there is any difference in meaning, the Vietnamese version prevails.</div>\n  <nav class="toc"', 1)
     # 8) trả lại script/style
     h = re.sub(r'\x00(\d+)\x00', lambda m: blocks[int(m.group(1))], h)
+    # 9) thẻ <script src> bị cất riêng ở bước đầu nên bước 5 không sửa được — lùi thêm một cấp tại đây (sửa 18/12/2026)
+    h = re.sub(r'(<script[^>]*\ssrc=")(%s)(assets/)' % re.escape(up), lambda m: m.group(1) + '../' + m.group(2) + m.group(3), h)
     return h
 
 def main():
